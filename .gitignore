@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Regenerable model binary (rebuild with `python train.py`)
+reports/model.joblib
+
+# Figures + metrics.json ARE committed so results render on GitHub.
