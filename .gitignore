@@ -6,6 +6,12 @@ __pycache__/
 venv/
 env/
 .pytest_cache/
+.mypy_cache/
+build/
+dist/
+
+# Environment
+.env
 
 # OS / editor
 .DS_Store
