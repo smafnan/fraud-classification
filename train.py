@@ -19,7 +19,7 @@ import joblib
 import numpy as np
 from sklearn.metrics import accuracy_score
 
-from src.fraud import (
+from fraud import (
     CostModel,
     build_models,
     evaluate_cv,
@@ -29,7 +29,7 @@ from src.fraud import (
     threshold_metrics,
     train_test_split_fraud,
 )
-from src.fraud.evaluate import plot_confusion, plot_cost_curve, plot_pr_curve
+from fraud.evaluate import plot_confusion, plot_cost_curve, plot_pr_curve
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -110,7 +110,7 @@ def main(argv: list[str] | None = None) -> int:
 
 
 def _report(y_true, proba, t: float) -> str:
-    from src.fraud import classification_report_at
+    from fraud import classification_report_at
     return classification_report_at(y_true, proba, t)
 
 

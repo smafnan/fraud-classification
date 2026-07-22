@@ -53,6 +53,11 @@ def test_expected_cost_counts_missed_fraud_and_false_alarms():
     assert expected_cost(y, proba, 0.5, amounts, cm) == pytest.approx(205.0)
 
 
+def test_cost_model_rejects_negative_review_cost():
+    with pytest.raises(ValueError):
+        CostModel(review_cost=-1.0)
+
+
 def test_optimal_threshold_minimises_cost():
     y = np.array([1, 1, 0, 0, 0])
     proba = np.array([0.95, 0.6, 0.4, 0.2, 0.1])

@@ -82,7 +82,7 @@ pip install -e ".[dev]"
 python train.py                    # full loop -> reports/
 python train.py --review-cost 25   # see the threshold move when false alarms cost more
 
-pytest -q                          # 7 tests
+pytest -q                          # 8 tests
 ```
 
 ## Project structure
@@ -95,7 +95,7 @@ src/fraud/
 ├── cost.py       # CostModel, expected_cost(), optimal_threshold() — the cost model
 └── evaluate.py   # threshold metrics, PR/cost/confusion plots
 train.py          # the full loop in one command
-tests/            # 7 pytest tests: data, cost math, metrics, models
+tests/            # 8 pytest tests: data, cost math, metrics, models
 reports/          # committed metrics.json + PNGs from a real run (model.joblib is gitignored)
 ```
 

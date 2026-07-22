@@ -34,6 +34,12 @@ class CostModel:
 
     review_cost: float = 5.0
 
+    def __post_init__(self) -> None:
+        if self.review_cost < 0:
+            raise ValueError(
+                f"review_cost must be non-negative, got {self.review_cost}"
+            )
+
 
 def expected_cost(
     y_true: np.ndarray,
